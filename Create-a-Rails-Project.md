@@ -1,4 +1,4 @@
-Previous Step [[Install Rails]]
+Previous Step [[Install Ruby on Rails]]
 
 Now that you have Ruby on Rails installed, you can create a rails project. 
 
