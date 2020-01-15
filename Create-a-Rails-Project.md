@@ -25,3 +25,7 @@ You should see
     Yay! You’re on Rails!
 
 Congratulations, you now have a ruby on rails project. 
+
+To shut down the rails server, type Control-C in the terminal window. 
+
+Next Step [[Create a Github Repo]]
