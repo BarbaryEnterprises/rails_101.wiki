@@ -24,4 +24,4 @@ You should see
 
     Yay! You’re on Rails!
 
-
+Congratulations, you now have a ruby on rails project. 
